@@ -1,0 +1,4 @@
+   - [ ] User authorization: sign up and log in
+   - [ ] Saving of user date data to database
+   - [ ] Generate relevant events based on preferences
+   - [ ] Production README
