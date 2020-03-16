@@ -1,7 +1,7 @@
-Arman Khatchatrian
-Ezra Hecker
-Ilya Dubinski
-Jamie Chu
+* Arman Khatchatrian
+* Ezra Hecker
+* Ilya Dubinski
+* Jamie Chu
 
 ### March 16 - 17
 - Build backend: All
