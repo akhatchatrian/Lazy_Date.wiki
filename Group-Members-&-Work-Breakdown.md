@@ -1,6 +1,6 @@
-**Arman Khatchatrian**
-**Ezra Hecker**
-**Ilya Dubinski**
+**Arman Khatchatrian**,
+**Ezra Hecker**,
+**Ilya Dubinski**,
 **Jamie Chu**
 
 ### March 16 - 17
